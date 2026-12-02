@@ -1,0 +1,123 @@
+
+body
+{
+    background-image: url("https://t3.ftcdn.net/jpg/08/45/37/14/360_F_845371485_Lo8v8PIB2a0U3Q5f4taoLDrQ5UuviWIR.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.header
+{
+    background: #DCC6E8;
+    padding: 15px;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: space-around;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    left: 0;
+}
+
+.child1, .child2, .child3, .child4
+{
+    background: #EADCF2;
+    border: 1px solid purple;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+a
+{
+    text-decoration: none;
+    color: #542B6B;
+}
+
+.heading
+{
+    text-align: center;
+    margin-top: 100px;
+    color: white;
+}
+
+.welcome
+{
+    text-align: center;
+    margin:150px auto;
+    color: purple;
+    background: lavender;
+    border-radius: 10px;
+    border: 2px solid purple;
+    padding: auto;
+    width: 500px;
+
+}
+
+.parent-card
+{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+.card
+{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin: 20px;
+    padding: 15px;
+    background-color: #EADCF2;
+    border: 1px solid #B99ACD;
+    text-align: center;
+    align-items: center;
+}
+
+.child31
+{
+    border: 1px dotted purple;
+    padding: 5px;
+}
+
+.admin-card
+{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin: 20px;
+    padding: 15px;
+    background: #E6D6F2;
+    border: 1px solid #B99ACD;
+    text-align: center;
+    align-items: center;
+    
+    
+}
+
+.admin-card img
+{
+    border-radius: 50%;
+}
+
+.contact
+{
+    background: #EADCF2;
+    border: 1px solid purple;
+    margin: 100px;
+    padding: 20px;
+    text-align: center;
+}
+
+.footer
+{
+    background: #DCC6E8;
+    text-align: center;
+    position: fixed;
+    width: 100%;
+    left: 0;
+    bottom: 0;
+    padding: 10px;
+}
